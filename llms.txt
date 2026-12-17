@@ -9,7 +9,7 @@ Soham Jariwala is the founding engineer at KARA (YC's first diamond startup), co
 ## Roles
 
 - Founding Engineer, KARA (YC's first diamond startup): turning diamonds into next-generation AI chips, April 2026 to present. https://karalabs.ai
-- Co-founder and CEO, Jewel Labs: a stealth company in the diamond and jewelry space, founded August 2025. Interviewed with Y Combinator for W27, placed in the top 10% of YC S26 applicants, and launched with over 100 letters of intent and a 350+ waitlist. https://jewellabs.org
+- Co-founder and CEO, Jewel Labs: a stealth company in the diamond and jewelry space, founded December 2025. Interviewed with Y Combinator for W27, placed in the top 10% of YC S26 applicants, and launched with over 100 letters of intent and a 350+ waitlist. https://jewellabs.org
 - Chief Information Officer, KOOV: AI company serving Indian finance and industry, including JM Financial. https://koovai.com
 - Technical Research Assistant, Carnegie Mellon University: integrated quantum photonics for NV-center-based fingerprinting of diamonds, toward blockchain-anchored anti-counterfeiting and provenance verification.
 
